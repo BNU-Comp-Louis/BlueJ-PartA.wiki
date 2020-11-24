@@ -1,6 +1,6 @@
 # Wiki Home Page: Louis Symons ID : 
 ## BSc Software Engineering 
-iOS Apps 
+Mobile Apps 
 ## CO452 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A 
 1. [App01: LabClass]() 
