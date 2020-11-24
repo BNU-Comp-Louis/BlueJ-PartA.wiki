@@ -6,5 +6,5 @@ Mobile Apps
 1. [App01: LabClass](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App01:-Lab-Classes) 
 2. [App02: Ticket Machine](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App02:-TicketMachine) 
 3. [App03: Student Grades](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App03:-StudentGrades)
-4. [App04: Stock Management]()
+4. [App04: Stock Management](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App04:-Product-Stock-Control)
 ## Course Work Assessment Part B 
