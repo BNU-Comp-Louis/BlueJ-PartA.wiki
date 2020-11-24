@@ -8,4 +8,4 @@ Mobile Apps
 3. [App03: Student Grades](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App03:-StudentGrades)
 4. [App04: Stock Management](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App04:-Product-Stock-Control)
 ## Course Work Assessment Part B 
-1. [App05: Product Stock App]()
+5. [App05: Product Stock App](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App05:-Stock-App)
