@@ -55,7 +55,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | **Method works need to adjust the printline for user**  | |
 | 10 | Print All Products | Print Chosen | All Products listed | 12 Products Listed  | N/A |
 | 11 | Deliver Product | id = 111,<br/> amount = 5 | quantity = 5 | Product delivered :111: Sony Tv stock level: 5  | N/A |
-| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile with a non-positive amount: -5
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile <br> with a non-positive amount: -5 <br>
 Product delivered :102: Razer Mobile stock level: 0  | N/A |
 | 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |100: Samsung Mobile stock level: 4
 Sold 2 of Samsung Mobile  | N/A |   
