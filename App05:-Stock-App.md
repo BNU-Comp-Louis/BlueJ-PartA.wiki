@@ -68,4 +68,9 @@ Links to Testing files
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%208%20to%2017.txt)   
 
 ## Evaluation (10  Marks)
-<h2><strong>Improvments</strong></h2>
+<h2><strong>Improvements to Application</strong></h2>
+*Be able to add more than one item to a sale
+*If more than One item is able to be added, function to remove or total basket.
+*Search Function for both Name and ID
+*Price for Products 
+*Transaction system able to imitate till procedures, Sell, change, refund etc.
