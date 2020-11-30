@@ -69,8 +69,8 @@ Links to Testing files
 
 ## Evaluation (10  Marks)
 <h2><strong>Improvements to Application</strong></h2>
-*Be able to add more than one item to a sale
-*If more than One item is able to be added, function to remove or total basket.
-*Search Function for both Name and ID
-*Price for Products 
-*Transaction system able to imitate till procedures, Sell, change, refund etc.
+<li>Be able to add more than one item to a sale</li>
+<li>If more than One item is able to be added, function to remove or total basket.</li>
+<li>Search Function for both Name and ID</li>
+<li>Price for Products</li> 
+<li>Transaction system able to imitate till procedures, Sell, change, refund etc.</li>
