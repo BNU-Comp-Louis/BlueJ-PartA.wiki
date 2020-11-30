@@ -64,8 +64,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%201%20to%207.txt)   
+[Tests 8 to 17.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%208%20to%2017.txt)   
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
