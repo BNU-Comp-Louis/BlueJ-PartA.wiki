@@ -44,23 +44,39 @@ Once the basic menu is working then extend the menu to offer the following addit
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 115,<br/> Name = "iPhone XS Max" | Product added |   | N/A |
-| 02 | Add Product | id = 116,<br/> Name = "NZXT Watercooler" | Product added |   | N/A |
-| 03 | Add Product | id = 117,<br/> Name = "Corsair 16gb Ram DDR4" | Product added |   | N/A |
-| 04 | Add Product | id = 118,<br/> Name = "Razer Mouse" | Product added |  | N/A |
-| 05 | Add Product | id = 119,<br/> Name = "Benq Monitor" | Product added |   | N/A |
-| 06 | Add Product<br/>(duplicate ID) | id = 100,<br/> name = "Sony Playstation" | Error Message |   | N/A  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Need to add a method to preform this check  | |
-| 08 | Remove Product | id = 100| Product removed |   | N/A |
-| 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | Method works need to adjust the printline for user  | |
-| 10 | Print All Products | Print Chosen | 12 products listed |  | N/A |
-| 11 | Deliver Product | id = 111,<br/> amount = 5 | quantity = 5 |  | N/A |
-| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message |   | N/A |
-| 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |  | N/A |   
-| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 |   | N/A |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message |  | N/A |   
-| 16 | Search Product | name = "Apple" | 3 Product Listed |   | N/A |
-| 17 | Low Stock | amount = 2 | 10 Products Listed |   | N/A |
+| 01 | Add Product | id = 115,<br/> Name = "iPhone XS Max" | Product added | You have added 115: iPhone XS Max stock level: 0 | N/A |
+| 02 | Add Product | id = 116,<br/> Name = "NZXT Watercooler" | Product added | You have added 116: NZXT watercooler stock level: 0 | N/A |
+| 03 | Add Product | id = 117,<br/> Name = "Corsair 16gb Ram DDR4" | Product added | You have added 117: Corsair 16gb Ram DDR4 stock level: 0 | N/A |
+| 04 | Add Product | id = 118,<br/> Name = "Razer Mouse" | Product added | You have added 118: Razer Mouse stock level: 0  | N/A |
+| 05 | Add Product | id = 119,<br/> Name = "Benq Monitor" | Product added |You have added 119: Benq Monitor stock level: 0 | N/A |
+| 06 | Add Product<br/>(duplicate ID) | id = 100,<br/> name = "Sony Playstation" | Error Message | This Product ID already Exists | N/A  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | **Need to add a method to preform this check ** | |
+| 08 | Remove Product | id = 100| Product removed |This Product has been removed | N/A |
+| 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | **Method works need to adjust the printline for user**  | |
+| 10 | Print All Products | Print Chosen | All Products listed | 12 Products Listed  | N/A |
+| 11 | Deliver Product | id = 111,<br/> amount = 5 | quantity = 5 | Product delivered :111: Sony Tv stock level: 5  | N/A |
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile with a non-positive amount: -5
+Product delivered :102: Razer Mobile stock level: 0  | N/A |
+| 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |100: Samsung Mobile stock level: 4
+Sold 2 of Samsung Mobile  | N/A |   
+| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 | Attempt to sell an out of stock item: In Stock 4 Ordered Amount : 5
+We only have : 4 Currently in Stock
+Please only order the amount we have in stock  | N/A |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | 100: Samsung Mobile stock level: 4
+The amount cannot be negative number | N/A |   
+| 16 | Search Product | name = "Apple" | 3 Product Listed |101: Apple Mobile stock level: 0
+104: Apple Mac stock level: 0
+110: Apple iPad stock level: 0   | N/A |
+| 17 | Low Stock | amount = 2 | 10 Products Listed |101: Apple Mobile stock level: 0
+102: Razer Mobile stock level: 0
+103: Samsung Tv stock level: 0
+104: Apple Mac stock level: 0
+105: Xbox  stock level: 0
+107: Alienware Laptop stock level: 0
+108: LG Mobile stock level: 0
+109: LG Tv  stock level: 0
+110: Apple iPad stock level: 0
+111: Sony Tv stock level: 0   | N/A |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
