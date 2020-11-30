@@ -50,7 +50,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 04 | Add Product | id = 118,<br/> Name = "Razer Mouse" | Product added | You have added 118: Razer Mouse stock level: 0  | N/A |
 | 05 | Add Product | id = 119,<br/> Name = "Benq Monitor" | Product added |You have added 119: Benq Monitor stock level: 0 | N/A |
 | 06 | Add Product<br/>(duplicate ID) | id = 100,<br/> name = "Sony Playstation" | Error Message | This Product ID already Exists | N/A  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | **Need to add a method to preform this check ** | |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | **Need to add a method to preform this check**  | |
 | 08 | Remove Product | id = 100| Product removed |This Product has been removed | N/A |
 | 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | **Method works need to adjust the printline for user**  | |
 | 10 | Print All Products | Print Chosen | All Products listed | 12 Products Listed  | N/A |
