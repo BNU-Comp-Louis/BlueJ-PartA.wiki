@@ -55,28 +55,19 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | **Method works need to adjust the printline for user**  | |
 | 10 | Print All Products | Print Chosen | All Products listed | 12 Products Listed  | N/A |
 | 11 | Deliver Product | id = 111,<br/> amount = 5 | quantity = 5 | Product delivered :111: Sony Tv stock level: 5  | N/A |
-| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile <br> with a non-positive amount: -5 <br>
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile<br>with a non-positive amount: -5<br>
 Product delivered :102: Razer Mobile stock level: 0  | N/A |
 | 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |100: Samsung Mobile stock level: 4
 Sold 2 of Samsung Mobile  | N/A |   
-| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 | Attempt to sell an out of stock item: In Stock 4 Ordered Amount : 5
-We only have : 4 Currently in Stock
+| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 | Attempt to sell an out of stock item:<br>In Stock 4 Ordered Amount : 5<br>We only have : 4 Currently in Stock
 Please only order the amount we have in stock  | N/A |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | 100: Samsung Mobile stock level: 4
 The amount cannot be negative number | N/A |   
 | 16 | Search Product | name = "Apple" | 3 Product Listed |101: Apple Mobile stock level: 0<br>104: Apple Mac stock level: 0<br>110: Apple iPad stock level: 0   | N/A |
 | 17 | Low Stock | amount = 2 | 10 Products Listed |101: Apple Mobile stock level: 0
-102: Razer Mobile stock level: 0
-103: Samsung Tv stock level: 0
-104: Apple Mac stock level: 0
-105: Xbox  stock level: 0
-107: Alienware Laptop stock level: 0
-108: LG Mobile stock level: 0
-109: LG Tv  stock level: 0
-110: Apple iPad stock level: 0
-111: Sony Tv stock level: 0   | N/A |
+102: Razer Mobile stock level: 0<br>103: Samsung Tv stock level: 0<br>104: Apple Mac stock level: 0<br>105: Xbox  stock level: 0<br>107: Alienware Laptop stock level: 0<br>108: LG Mobile stock level: 0<br>109: LG Tv  stock level: 0<br>110: Apple iPad stock level: 0<br>111: Sony Tv stock level: 0   | N/A |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+Links to Testing files  
 
 [Tests 1 to 7.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%201%20to%207.txt)   
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%208%20to%2017.txt)   
