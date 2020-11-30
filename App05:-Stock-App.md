@@ -58,8 +58,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | Attempt to restock Razer Mobile<br>with a non-positive amount: -5<br>| N/A |
 | 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |100: Samsung Mobile stock level: 4<br>Sold 2 of Samsung Mobile  | N/A |   
 | 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 | Attempt to sell an out of stock item:<br>In Stock 4 Ordered Amount : 5<br>We only have : 4 Currently in Stock| N/A |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | 100: Samsung Mobile stock level: 4
-The amount cannot be negative number | N/A |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | 100: Samsung Mobile stock level: 4<br>The amount cannot be negative number | N/A |   
 | 16 | Search Product | name = "Apple" | 3 Product Listed |101: Apple Mobile stock level: 0<br>104: Apple Mac stock level: 0<br>110: Apple iPad stock level: 0   | N/A |
 | 17 | Low Stock | amount = 2 | 10 Products Listed |101: Apple Mobile stock level: 0<br>102: Razer Mobile stock level: 0<br>103: Samsung Tv stock level: 0<br>104: Apple Mac stock level: 0<br>105: Xbox  stock level: 0<br>107: Alienware Laptop stock level: 0<br>108: LG Mobile stock level: 0<br>109: LG Tv  stock level: 0<br>110: Apple iPad stock level: 0<br>111: Sony Tv stock level: 0   | N/A |
 
