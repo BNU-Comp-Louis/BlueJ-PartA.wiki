@@ -68,4 +68,4 @@ Links to Testing files
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/app05-stock/Tests%208%20to%2017.txt)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+<h2><strong>Improvments</strong></h2>
