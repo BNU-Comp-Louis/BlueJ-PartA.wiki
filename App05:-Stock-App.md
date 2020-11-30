@@ -69,7 +69,7 @@ Links to Testing files
 
 ## Evaluation (10  Marks)
 <h2><strong>Improvements to Application</strong></h2>
-<li>Be able to add more than one item to a sale</li>
+<li>Be able to add more than one item to a sale, (Basket Class)</li>
 <li>If more than One item is able to be added, function to remove or total basket.</li>
 <li>Search Function for both Name and ID</li>
 <li>Price for Products</li> 
