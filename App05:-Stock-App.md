@@ -50,17 +50,17 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 04 | Add Product | id = 118,<br/> Name = "Razer Mouse" | Product added | N/A  | |
 | 05 | Add Product | id = 119,<br/> Name = "Benq Monitor" | Product added | N/A  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 100,<br/> name = "Sony Playstation" | Error Message | N/A  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Need to add a method to preform this check  | |
+| 08 | Remove Product | id = 100| Product removed | N/A  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 200| Error Message | Method works need to adjust the printline for user  | |
+| 10 | Print All Products | Print Chosen | 12 products listed |  | N/A |
+| 11 | Deliver Product | id = 111,<br/> amount = 5 | quantity = 5 | N/A  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -5 | Error Message | N/A  | |
+| 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 5 |  | N/A |   
+| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 5 | quantity = 4 | N/A  | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | N/A | |   
+| 16 | Search Product | name = "Apple" | 3 Product Listed | N/A  | |
+| 17 | Low Stock | amount = 2 | 10 Products Listed | N/A  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
