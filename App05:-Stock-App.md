@@ -64,8 +64,7 @@ We only have : 4 Currently in Stock
 Please only order the amount we have in stock  | N/A |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | 100: Samsung Mobile stock level: 4
 The amount cannot be negative number | N/A |   
-| 16 | Search Product | name = "Apple" | 3 Product Listed |101: Apple Mobile stock level: 0 <br>
-104: Apple Mac stock level: 0 <br> 110: Apple iPad stock level: 0   | N/A |
+| 16 | Search Product | name = "Apple" | 3 Product Listed |101: Apple Mobile stock level: 0<br>104: Apple Mac stock level: 0<br>110: Apple iPad stock level: 0   | N/A |
 | 17 | Low Stock | amount = 2 | 10 Products Listed |101: Apple Mobile stock level: 0
 102: Razer Mobile stock level: 0
 103: Samsung Tv stock level: 0
