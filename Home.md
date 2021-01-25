@@ -9,3 +9,4 @@ Mobile Apps
 4. [App04: Stock Management](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App04:-Product-Stock-Control)
 ## Course Work Assessment Part B 
 5. [App05: Product Stock App](https://github.com/BNU-Comp-Louis/BlueJ-PartA/wiki/App05:-Stock-App)
+6. [App06: Zuul Game](https://github.com/BNU-Comp-Louis/BlueJ-PartA/tree/master/App06-ZuulGame:-Stock-App)
