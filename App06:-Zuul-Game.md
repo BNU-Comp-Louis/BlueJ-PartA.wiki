@@ -59,7 +59,9 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/App06-ZuulGame/Game%20play/Example%20game.txt)
+![Example Game]
+## Game Walk Through
+(https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/App06-ZuulGame/Game%20play/Example%20game.txt)
 ## Programming Issues (20 marks for 10 issues)
 https://github.com/BNU-Comp-Louis/BlueJ-PartA/issues/3
 https://github.com/BNU-Comp-Louis/BlueJ-PartA/issues/2
