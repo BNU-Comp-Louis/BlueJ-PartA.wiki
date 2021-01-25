@@ -62,6 +62,7 @@ These walkthroughs should include*
 
 ## Game Walk Through
 (https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/App06-ZuulGame/Game%20play/Example%20game.txt)
+(https://github.com/BNU-Comp-Louis/BlueJ-PartA/blob/master/App06-ZuulGame/Game%20play/Example%20game%202.txt)
 ## Programming Issues (20 marks for 10 issues)
 https://github.com/BNU-Comp-Louis/BlueJ-PartA/issues/3
 https://github.com/BNU-Comp-Louis/BlueJ-PartA/issues/2
